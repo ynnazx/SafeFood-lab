@@ -1,0 +1,12 @@
+.venv/
+.venv312/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+db.sqlite3
+staticfiles/
+media/
+.vscode/
+.idea/
